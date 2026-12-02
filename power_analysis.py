@@ -11,7 +11,7 @@ Replicates G*Power "ANOVA: Repeated measures, within factors".
 import numpy as np
 from scipy.stats import f as fdist, ncf
 
-N = 16        # participants
+N = 15        # participants
 M = 3         # tempo levels
 RHO = 0.5     # assumed correlation among repeated measures
 ALPHA = 0.05
